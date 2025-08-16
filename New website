@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Engineering Corporation - Industrial Equipment Manufacturers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .tagline {
+            font-style: italic;
+        }
+        .showcase {
+            background: #f4f4f4;
+            padding: 30px 0;
+            text-align: center;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 20px 0;
+        }
+        .product-card {
+            width: 30%;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+        .contact-btn {
+            display: inline-block;
+            background: #ff6600;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">STAR ENGINEERING CORPORATION</div>
+            <div class="tagline">Quality Industrial Equipment Manufacturers Since 1995</div>
+        </div>
+    </header>
+
+    <section class="showcase">
+        <div class="container">
+            <h1>Premium Industrial Equipment & Machinery</h1>
+            <p>Manufacturers of high-quality industrial burners, thermic fluid heaters, and heating systems</p>
+            <a href="#contact" class="contact-btn">Contact Us</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2>Our Products</h2>
+        <div class="products">
+            <div class="product-card">
+                <h3>Industrial Burners</h3>
+                <p>High efficiency burners for various industrial applications with customized solutions.</p>
+            </div>
+            <div class="product-card">
+                <h3>Thermic Fluid Heaters</h3>
+                <p>Energy efficient heaters with advanced thermal oil technology.</p>
+            </div>
+            <div class="product-card">
+                <h3>Heating Systems</h3>
+                <p>Complete heating solutions for industrial processes and manufacturing.</p>
+            </div>
+        </div>
+
+        <div id="about">
+            <h2>About Us</h2>
+            <p>Star Engineering Corporation has been a trusted name in industrial equipment manufacturing since 1995. We specialize in designing and manufacturing high-quality burners, heaters, and thermal systems for various industries.</p>
+            <p>Our commitment to quality, innovation, and customer satisfaction has made us a preferred supplier to industries across India.</p>
+        </div>
+
+        <div id="contact">
+            <h2>Contact Us</h2>
+            <p><strong>Address:</strong> Plot No. 12, Industrial Area, Phase II, Chandigarh, 160002</p>
+            <p><strong>Phone:</strong> +91-9876543210</p>
+            <p><strong>Email:</strong> info@starenggcorp.com</p>
+            <p><strong>IndiaMart:</strong> <a href="https://www.indiamart.com/star-engg-corp/" target="_blank">View our full catalog</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Star Engineering Corporation. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
